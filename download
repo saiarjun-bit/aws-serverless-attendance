@@ -1,0 +1,16 @@
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfplan
+tfplan
+*.tfvars
+*.tfvars.json
+.env
+.env.*
+*accessKeys.csv
+*credentials.csv
+.aws/
+crash.log
+__pycache__/
+*.pyc
+lambda_function.zip

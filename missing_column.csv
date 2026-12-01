@@ -1,0 +1,5 @@
+@'
+student_id,name,classes_held
+101,Arun,40
+102,Rahul,40
+'@ | Set-Content samples/missing_column.csv -Encoding ascii
